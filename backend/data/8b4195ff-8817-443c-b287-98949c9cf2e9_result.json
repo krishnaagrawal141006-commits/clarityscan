@@ -1,0 +1,62 @@
+{
+  "file_id": "8b4195ff-8817-443c-b287-98949c9cf2e9",
+  "scan_type": "spine",
+  "analysis_timestamp": 1776499459.380273,
+  "status": "complete",
+  "summary": "VISTA-3D segmentation of spine MRI completed. 3 region(s) identified, 3 with high confidence (\u226585%). Detailed findings listed below. Clinical correlation recommended.",
+  "findings": [
+    {
+      "label": "L4-L5 Disc Herniation",
+      "description": "Posterior disc herniation with mild thecal sac impression",
+      "size_mm": [
+        11.2,
+        8.6,
+        7.4
+      ],
+      "location": "L4-L5 intervertebral disc, central-left paracentral",
+      "confidence": 0.97,
+      "severity": "moderate",
+      "segment_id": "disc_herniation_01"
+    },
+    {
+      "label": "Lumbar Spinal Stenosis",
+      "description": "Moderate central canal stenosis at L3-L4 level",
+      "size_mm": [
+        9.8,
+        7.2,
+        6.5
+      ],
+      "location": "L3-L4 central canal",
+      "confidence": 0.85,
+      "severity": "moderate",
+      "segment_id": "stenosis_01"
+    },
+    {
+      "label": "Schmorl Nodes",
+      "description": "Small intraosseous disc herniations in multiple thoracic endplates",
+      "size_mm": [
+        5.1,
+        4.3,
+        4.0
+      ],
+      "location": "T8-T10 vertebral endplates",
+      "confidence": 0.85,
+      "severity": "mild",
+      "segment_id": "schmorl_01"
+    }
+  ],
+  "metadata": {
+    "file_id": "8b4195ff-8817-443c-b287-98949c9cf2e9",
+    "original_filename": "WhatsApp Image 2026-04-17 at 22.38.07.jpeg",
+    "extension": ".jpeg",
+    "size_bytes": 45815,
+    "upload_timestamp": 1776499455.7943873,
+    "status": "uploaded",
+    "patient_id": "PT-43461",
+    "study_date": "2026-04-18",
+    "modality": "MRI",
+    "accession_number": "ACC796409"
+  },
+  "impression": "1. Spine MRI demonstrates findings consistent with L4-L5 Disc Herniation, Lumbar Spinal Stenosis.\n2. No acute hemorrhage identified on this AI-assisted review.\n3. Radiologist verification required prior to clinical decision-making.",
+  "radiologist_note": "AI-assisted analysis. Clinical review required before use."
+}

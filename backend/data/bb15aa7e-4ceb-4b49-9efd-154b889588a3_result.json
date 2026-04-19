@@ -1,0 +1,68 @@
+{
+  "file_id": "bb15aa7e-4ceb-4b49-9efd-154b889588a3",
+  "scan_type": "spine",
+  "analysis_timestamp": 1776514722.4239562,
+  "status": "complete",
+  "engine": "vista3d-mock",
+  "model": "mock (non-NIfTI input \u2014 upload .nii or .nii.gz for real segmentation)",
+  "summary": "VISTA-3D (preview mode) segmentation of spine MRI completed. 3 region(s) identified, 2 with high confidence (\u226585%). Detailed findings listed below. Clinical correlation recommended.",
+  "findings": [
+    {
+      "label": "L4-L5 Disc Herniation",
+      "description": "Posterior disc herniation with mild thecal sac impression",
+      "size_mm": [
+        11.2,
+        8.6,
+        7.4
+      ],
+      "location": "L4-L5 intervertebral disc, central-left paracentral",
+      "confidence": 0.96,
+      "severity": "moderate",
+      "segment_id": "disc_herniation_01",
+      "source": "mock"
+    },
+    {
+      "label": "Lumbar Spinal Stenosis",
+      "description": "Moderate central canal stenosis at L3-L4 level",
+      "size_mm": [
+        9.8,
+        7.2,
+        6.5
+      ],
+      "location": "L3-L4 central canal",
+      "confidence": 0.86,
+      "severity": "moderate",
+      "segment_id": "stenosis_01",
+      "source": "mock"
+    },
+    {
+      "label": "Schmorl Nodes",
+      "description": "Small intraosseous disc herniations in multiple thoracic endplates",
+      "size_mm": [
+        5.1,
+        4.3,
+        4.0
+      ],
+      "location": "T8-T10 vertebral endplates",
+      "confidence": 0.82,
+      "severity": "mild",
+      "segment_id": "schmorl_01",
+      "source": "mock"
+    }
+  ],
+  "metadata": {
+    "file_id": "bb15aa7e-4ceb-4b49-9efd-154b889588a3",
+    "original_filename": "WhatsApp Image 2026-04-17 at 22.38.07.jpeg",
+    "extension": ".jpeg",
+    "size_bytes": 45815,
+    "upload_timestamp": 1776514714.908275,
+    "status": "uploaded",
+    "scan_type": "brain",
+    "patient_id": "PT-61106",
+    "study_date": "2026-04-18",
+    "modality": "MRI",
+    "accession_number": "ACC383510"
+  },
+  "impression": "1. Spine MRI demonstrates findings consistent with L4-L5 Disc Herniation, Lumbar Spinal Stenosis.\n2. No acute hemorrhage identified on this AI-assisted review.\n3. Radiologist verification required prior to clinical decision-making.",
+  "radiologist_note": "AI-assisted analysis (mock mode). Clinical review required before use."
+}
